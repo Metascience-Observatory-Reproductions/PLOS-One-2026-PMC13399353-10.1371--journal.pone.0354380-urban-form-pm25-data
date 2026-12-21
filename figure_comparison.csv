@@ -1,0 +1,8 @@
+figure,panel,compared,published,file,agree
+Fig 14,Local R-squared,legend class limits vs 'LocalR2' in GW-XGBoost results.xls,0.156505 0.207531 0.244452 0.270976 0.300941 0.350823,0.156505 to 0.350823,6 of 6 limits equal a file value (6 decimals)
+Fig 14,Standard residuals,legend class limits vs 'StdResid' in GW-XGBoost results.xls,-3.819431 -1.217557 -0.375162 0.37293 1.194226 3.213547,-3.819431 to 3.213547,6 of 6 limits equal a file value (6 decimals)
+Fig 3,RND,legend range vs column RND of GW-XGBoost rawdata.xls,0 to 0.188,1e-06 to 4.822e-05,no
+Fig 3,RD,legend range vs column RD of GW-XGBoost rawdata.xls,0 to 0.032,3.482e-07 to 1.705e-05,no
+Fig 3,PWB,legend range vs column PWB of GW-XGBoost rawdata.xls,0 to 0.034,0.005 to 0.06,no
+Fig 3,PTL,legend range vs column PTL of GW-XGBoost rawdata.xls,0 to 0.024,0.01 to 0.08,no
+Fig 3,DEM,legend range vs column DEM of GW-XGBoost rawdata.xls,0 to 255,5.001 to 120,no
